@@ -1,0 +1,10 @@
+streamlit
+pandas
+python-dotenv
+matplotlib
+seaborn
+langchain
+langchain-groq
+langchain-experimental
+tabulate
+openpyxl

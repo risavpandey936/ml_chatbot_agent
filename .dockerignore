@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.env
+temp_plot.png
+
+.git/
+.gitignore
+.dockerignore
+Dockerfile
+render.yaml
+run.ps1

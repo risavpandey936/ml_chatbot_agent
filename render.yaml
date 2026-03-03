@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: ml-chatbot-agent
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: oregon
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false # Set this up manually inside the Render Dashboard
